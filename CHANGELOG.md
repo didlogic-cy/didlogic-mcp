@@ -3,6 +3,10 @@
 Every release of the didlogic MCP server. Versions match the server version
 reported at <https://mcp.didlogic.com/health>.
 
+## [4.10.7] - 2026-12-21
+
+- Fixed bugs and improved reliability.
+
 ## [4.10.6] - 2026-12-08
 
 - New tools to read and set your account's webhook URLs.
