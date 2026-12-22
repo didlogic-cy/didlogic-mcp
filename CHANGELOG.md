@@ -3,6 +3,10 @@
 Every release of the didlogic MCP server. Versions match the server version
 reported at <https://mcp.didlogic.com/health>.
 
+## [4.10.8] - 2026-12-22
+
+- Fixed bugs and improved reliability.
+
 ## [4.10.7] - 2026-12-21
 
 - Fixed bugs and improved reliability.
